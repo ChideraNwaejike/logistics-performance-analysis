@@ -47,7 +47,7 @@ Description: The underlying Star Schema architectural design engineered in Power
 
 
 >  Note: To review the high-resolution report documentation file directly, check the repository folder for:
-> * [Chidera Nwaejike Logistics Performance.pdf](Dashboards/Chidera%20Nwaejike%20Logistics%20Performance.pdf)
+> * [Chidera Nwaejike Logistics Performance.pbix](Dashboards/Chidera%20Nwaejike%20Logistics%20Performance.pbix)
 
 ---
 
